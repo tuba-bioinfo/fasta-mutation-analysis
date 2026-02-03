@@ -1,0 +1,6 @@
+>Gene1
+ATGAGT
+>Gene2
+GGGTAA
+>Gene3
+ACTTGA
